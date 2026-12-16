@@ -1,0 +1,47 @@
+name: taqa_plus
+description: Taqa Plus - Smart Electricity Monitoring App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  iconsax: ^0.0.8
+  fl_chart: ^0.69.0
+  intl: ^0.20.2
+  url_launcher: ^6.3.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  crypto: ^3.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: Ubuntu
+      fonts:
+        - asset: assets/fonts/Ubuntu-L.ttf
+          weight: 300
+        - asset: assets/fonts/Ubuntu-R.ttf
+          weight: 400
+        - asset: assets/fonts/Ubuntu-M.ttf
+          weight: 500
+        - asset: assets/fonts/Ubuntu-B.ttf
+          weight: 700
+    - family: NotoKufiArabic
+      fonts:
+        - asset: assets/fonts/NotoKufiArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoKufiArabic-Bold.ttf
+          weight: 700
